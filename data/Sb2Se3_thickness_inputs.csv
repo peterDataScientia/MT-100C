@@ -1,0 +1,4 @@
+device,thickness_nm,Eg_eV,chi_eV_UPS_derived,Nt_cm-3,activation_energy_eV,sigma_p_cm2,lifetime_us,heldout_EQE_delta_mA_cm2
+D10,235,1.234,4.036,2.98e15,0.195,3.21e-16,0.105,1.61
+D20,550,1.203,4.157,3.23e15,0.183,8.75e-17,0.353,1.08
+D30,730,1.182,4.268,2.93e15,0.214,1.21e-15,0.028,1.93
