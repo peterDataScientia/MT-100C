@@ -1,0 +1,18 @@
+parameter,unit,SnO2,CdS,Sb2Se3,Spiro_OMeTAD,provenance
+thickness,um,0.04,0.06,0.55,0.05,SnO2 provisional literature; others Cao
+Eg,eV,3.5,2.4,1.203,3.2,Cao S3 absorber; others L1/L2
+chi,eV,4.1,3.85,4.157,2.1,CdS and absorber UPS-derived; CdS Eg assumed; others L1/L2
+epsilon_r,1,9,10,18,3,L1/L2
+Nc,cm^-3,4.36e+18,2.2e+18,2.2e+18,2.5e+18,L1/L2
+Nv,cm^-3,2.52e+19,1.8e+19,1.8e+19,1.8e+19,L1/L2
+mu_n,cm^2/V/s,0.006,100,15,0.0002,L1/L2; SnO2 transferred from different stack
+mu_p,cm^2/V/s,0.006,25,5.1,0.0002,L1/L2
+Nd,cm^-3,1e+18,1e+18,0,0,L1/L2; absorber near intrinsic assumption
+Na,cm^-3,0,0,10000000000000.0,1e+18,L1/L2; absorber order-of-magnitude prior not measured D20
+vth_n,cm/s,10000000.0,10000000.0,10000000.0,10000000.0,L1 common assumption
+vth_p,cm/s,10000000.0,10000000.0,10000000.0,10000000.0,L1 common assumption
+Nt,cm^-3,1000000000000000.0,100000000000000.0,3230000000000000.0,100000000000000.0,Cao Table 2 absorber; others L1/L2
+sigma_p,cm^2,,,8.75e-17,,Cao Table 2; remaining unknown
+sigma_n,cm^2,,,,,unknown; sensitivity required
+activation_energy,eV,,,0.183,,Cao Table 2; trap assignment requires confirmation
+absorption,cm^-1,,,,,spectral inputs not yet established
