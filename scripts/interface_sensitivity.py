@@ -13,8 +13,9 @@ def prepare(home,label):
     raw=(home/'def'/(base+'.def')).read_bytes().replace((base+'.abs').encode(),(tag+'.abs').encode())
     # SCAPS 3.3.07 cannot create the first interface defect through add_default.
     # Insert the native definition block, matching bundled CdTe/CIGS examples.
-    i,nt=PROFILES[label]
-    if i:
+    case=PROFILES[label]
+    entries=[(*case,0.60)] if isinstance(case,tuple) else case
+    for i,nt,energy in entries:
         positions=list(re.finditer(rb'(?m)^interface properties\r?\n',raw))
         assert len(positions)==3
         pos=positions[i-1].end()
@@ -33,7 +34,7 @@ def prepare(home,label):
             'Relative hole mass :  1.00e+00\r\n'
             'energy distribution : single\r\n'
             'Reference for defect energy :  3 ; 3 = above highest EV; 4 = below lowest EC; 5 = above Ei left; 6 = above Ei right; 7 = above EV left; 8 = above EV right; 9 = above middle of interface gap\r\n'
-            'Et :  0.60 [eV]\r\n'
+            f'Et :  {energy:.3f} [eV]\r\n'
             'Ekar :  0.10 [eV]\r\n'
             f'N : {nt*1e4:.8e} [/m^2]\r\n\r\n\r\n'
         ).encode('ascii')
@@ -49,12 +50,16 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--prepare-only',type=Path)
     parser.add_argument('--refine',action='store_true')
+    parser.add_argument('--mechanisms',action='store_true')
     parser.add_argument('--iv-only',action='store_true')
     
     args=parser.parse_args()
     if args.refine:
         PROFILES.clear()
         PROFILES.update({'back_2e13':(1,2e13),'back_5e13':(1,5e13),'back_1e14':(1,1e14),'back_2e14':(1,2e14),'front_1e13':(2,1e13),'front_1e14':(2,1e14)})
+    if args.mechanisms:
+        PROFILES.clear()
+        PROFILES.update({'back_E020':[(1,1e13,0.2)],'back_E040':[(1,1e13,0.4)],'back_E080':[(1,1e13,0.8)],'dual_front_1e13':[(1,1e13,0.6),(2,1e13,0.6)],'dual_front_5e13':[(1,1e13,0.6),(2,5e13,0.6)],'dual_front_1e14':[(1,1e13,0.6),(2,1e14,0.6)]})
     if args.prepare_only:
         for label in PROFILES: print(prepare(args.prepare_only,label))
         return
@@ -117,3 +122,4 @@ def main():
     print((dest/'summary.csv').read_text())
 
 if __name__=='__main__': main()
+
