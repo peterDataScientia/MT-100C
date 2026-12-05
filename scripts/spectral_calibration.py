@@ -64,6 +64,7 @@ def main():
     import argparse
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--prepare-only',type=Path)
+    parser.add_argument('--retry-bulk',action='store_true',help='Use observed converged voltage limits for bulk diagnostics')
     args=parser.parse_args()
     if args.prepare_only:
         for label in PROFILES: print(prepare(args.prepare_only,label))
@@ -82,8 +83,10 @@ def main():
     with (dest/'summary.csv').open('w',newline='') as f:
         writer=csv.DictWriter(f,fields); writer.writeheader()
         for label in PROFILES:
+            if args.retry_bulk and label=='bulk_reference': continue
+            stop = {'bulk_sigma_1e14':0.77,'bulk_sigma_1e13':0.765,'bulk_sigma_1e12':0.765,'bulk_midgap':0.77,'bulk_midgap_sigma_1e13':0.765}.get(label,0.81) if args.retry_bulk else 0.81
             tag=prepare(s.home,label)
-            script='\n'.join(['set quitscript.quitSCAPS','set errorhandling.overwritefile','clear all',f'load definitionfile {tag}.def','load spectrumfile AM1_5G 1 sun.spe','clear actions','action light','action workingpoint.temperature 298.15','action iv.startV 0','action iv.stopV 0.81','action iv.increment 0.005','action iv.doiv','action qe.startlambda 300','action qe.stoplambda 1100','action qe.increment 10','action qe.doqe','calculate singleshot',f'save results.iv {tag}.iv',f'save results.qe {tag}.qe'])+'\n'
+            script='\n'.join(['set quitscript.quitSCAPS','set errorhandling.overwritefile','clear all',f'load definitionfile {tag}.def','load spectrumfile AM1_5G 1 sun.spe','clear actions','action light','action workingpoint.temperature 298.15','action iv.startV 0',f'action iv.stopV {stop}','action iv.increment 0.005','action iv.doiv','action qe.startlambda 300','action qe.stoplambda 1100','action qe.increment 10','action qe.doqe','calculate singleshot',f'save results.iv {tag}.iv',f'save results.qe {tag}.qe'])+'\n'
             (dest/(tag+'.script')).write_text(script)
             for sub,ext in [('def','.def'),('absorption','.abs')]:
                 shutil.copyfile(s.home/sub/(tag+ext),dest/(tag+ext))
@@ -101,7 +104,7 @@ def main():
                         if len(line.split())==11:
                             try: v,j,*rest=map(float,line.split())
                             except ValueError: continue
-                            if 0<=v<=0.810001: currents.append(j)
+                            if 0<=v<=stop+0.000001: currents.append(j)
                     if not currents or min(currents)>0 or max(currents)<0:
                         for key in ('Voc_V','FF_pct','PCE_pct'): row.pop(key,None)
                         row['errors']='No zero-current crossing within converged voltage range'
