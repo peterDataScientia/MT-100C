@@ -83,7 +83,7 @@ def main():
         writer=csv.DictWriter(f,fields); writer.writeheader()
         for label in PROFILES:
             tag=prepare(s.home,label)
-            script='\n'.join(['set quitscript.quitSCAPS','set errorhandling.overwritefile','clear all',f'load definitionfile {tag}.def','load spectrumfile AM1_5G 1 sun.spe','clear actions','action light','action workingpoint.temperature 298.15','action iv.startV 0','action iv.stopV 1.0','action iv.increment 0.01','action iv.doiv','action qe.startlambda 300','action qe.stoplambda 1100','action qe.increment 10','action qe.doqe','calculate singleshot',f'save results.iv {tag}.iv',f'save results.qe {tag}.qe'])+'\n'
+            script='\n'.join(['set quitscript.quitSCAPS','set errorhandling.overwritefile','clear all',f'load definitionfile {tag}.def','load spectrumfile AM1_5G 1 sun.spe','clear actions','action light','action workingpoint.temperature 298.15','action iv.startV 0','action iv.stopV 0.81','action iv.increment 0.005','action iv.doiv','action qe.startlambda 300','action qe.stoplambda 1100','action qe.increment 10','action qe.doqe','calculate singleshot',f'save results.iv {tag}.iv',f'save results.qe {tag}.qe'])+'\n'
             (dest/(tag+'.script')).write_text(script)
             for sub,ext in [('def','.def'),('absorption','.abs')]:
                 shutil.copyfile(s.home/sub/(tag+ext),dest/(tag+ext))
@@ -95,6 +95,16 @@ def main():
                 for name,path in out.files.items(): shutil.copyfile(path,dest/name)
                 if not out.errors and not out.timed_out:
                     row.update(opt.metrics(dest/(tag+'.iv')))
+                    # Do not accept extrapolated Voc or FF/PCE without a zero-current crossing.
+                    currents=[]
+                    for line in (dest/(tag+'.iv')).read_text(errors='replace').splitlines():
+                        if len(line.split())==11:
+                            try: v,j,*rest=map(float,line.split())
+                            except ValueError: continue
+                            if 0<=v<=0.810001: currents.append(j)
+                    if not currents or min(currents)>0 or max(currents)<0:
+                        for key in ('Voc_V','FF_pct','PCE_pct'): row.pop(key,None)
+                        row['errors']='No zero-current crossing within converged voltage range'
                     qe={}
                     for line in (dest/(tag+'.qe')).read_text(errors='replace').splitlines():
                         try:
