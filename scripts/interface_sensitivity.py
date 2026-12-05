@@ -1,24 +1,48 @@
 """Interface recombination diagnostic. Assumed neutral midgap-like traps, not measurements."""
-import csv, math, shutil
+import csv, math, shutil, re
 from datetime import datetime
 from pathlib import Path
 from scripts import spectral_calibration as spec
 from scripts import optical_sweep as opt
 ROOT=Path(__file__).resolve().parents[1]
 # Left-to-right definition: Spiro / Sb2Se3 / CdS / SnO2.
-PROFILES={'reference':(0,0), 'back_1e11':(1,1e11),'back_1e13':(1,1e13),'front_1e11':(2,1e11),'front_1e13':(2,1e13),'front_1e14':(2,1e14)}
+PROFILES={'back_1e11':(1,1e11),'back_1e13':(1,1e13),'front_1e11':(2,1e11),'front_1e13':(2,1e13),'front_1e14':(2,1e14)}
 def prepare(home,label):
     base=spec.prepare(home,'combined')
     tag='D20_if_'+label
     raw=(home/'def'/(base+'.def')).read_bytes().replace((base+'.abs').encode(),(tag+'.abs').encode())
+    # SCAPS 3.3.07 cannot create the first interface defect through add_default.
+    # Insert the native definition block, matching bundled CdTe/CIGS examples.
+    i,nt=PROFILES[label]
+    if i:
+        positions=list(re.finditer(rb'(?m)^interface properties\r?\n',raw))
+        assert len(positions)==3
+        pos=positions[i-1].end()
+        next_layer=re.search(rb'(?m)^layer\r?\n',raw[pos:])
+        assert next_layer
+        end=pos+next_layer.start()
+        block=(
+            'interface recombination\r\n\r\n'
+            'type : neutral\r\n'
+            'sigma_nleft : 1.000e-19 [m^2]\r\n'
+            'sigma_nright : 1.000e-19 [m^2]\r\n'
+            'sigma_pleft : 1.000e-19 [m^2]\r\n'
+            'sigma_pright : 1.000e-19 [m^2]\r\n'
+            'Tunneling to trap: 0 (0: no tunneling, 1: with tunneling)\r\n'
+            'Relative electron mass :  1.00e+00\r\n'
+            'Relative hole mass :  1.00e+00\r\n'
+            'energy distribution : single\r\n'
+            'Reference for defect energy :  3 ; 3 = above highest EV; 4 = below lowest EC; 5 = above Ei left; 6 = above Ei right; 7 = above EV left; 8 = above EV right; 9 = above middle of interface gap\r\n'
+            'Et :  0.60 [eV]\r\n'
+            'Ekar :  0.10 [eV]\r\n'
+            f'N : {nt*1e4:.8e} [/m^2]\r\n\r\n\r\n'
+        ).encode('ascii')
+        raw=raw[:end].rstrip()+b'\r\n\r\n'+block+raw[end:]
     (home/'def'/(tag+'.def')).write_bytes(raw)
     shutil.copyfile(home/'absorption'/(base+'.abs'),home/'absorption'/(tag+'.abs'))
     return tag
 def interface_commands(label):
-    i,nt=PROFILES[label]
-    if not i: return []
-    p=f'set interface{i}.IFdefect1.'
-    return [p+'add_default',p+'singlelevel',p+'neutral',p+'abovehighestEV',p+'Et 0.6',p+f'Ntotal {nt:g}',p+'capture_cross_section.electrons 1e-15',p+'capture_cross_section.holes 1e-15']
+    return []
 
 def main():
     import argparse
