@@ -48,8 +48,13 @@ def main():
     import argparse
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--prepare-only',type=Path)
+    parser.add_argument('--refine',action='store_true')
+    parser.add_argument('--iv-only',action='store_true')
     
     args=parser.parse_args()
+    if args.refine:
+        PROFILES.clear()
+        PROFILES.update({'back_2e13':(1,2e13),'back_5e13':(1,5e13),'back_1e14':(1,1e14),'back_2e14':(1,2e14),'front_1e13':(2,1e13),'front_1e14':(2,1e14)})
     if args.prepare_only:
         for label in PROFILES: print(prepare(args.prepare_only,label))
         return
@@ -70,13 +75,15 @@ def main():
             stop = 0.60
             tag=prepare(s.home,label)
             script='\n'.join(['set quitscript.quitSCAPS','set errorhandling.overwritefile','clear all',f'load definitionfile {tag}.def',*interface_commands(label),f'save settings.definitionfile {tag}_applied.def','load spectrumfile AM1_5G 1 sun.spe','clear actions','action light','action workingpoint.temperature 298.15','action iv.startV 0',f'action iv.stopV {stop}','action iv.increment 0.005','action iv.doiv','action qe.startlambda 300','action qe.stoplambda 1100','action qe.increment 10','action qe.doqe','calculate singleshot',f'save results.iv {tag}.iv',f'save results.qe {tag}.qe'])+'\n'
+            if args.iv_only:
+                script='\n'.join(line for line in script.splitlines() if not line.startswith(('action qe.','save results.qe ')))+'\n'
             (dest/(tag+'.script')).write_text(script)
             for sub,ext in [('def','.def'),('absorption','.abs')]:
                 shutil.copyfile(s.home/sub/(tag+ext),dest/(tag+ext))
             row={'case':label,'status':'failed'}
             print('Running',tag,flush=True)
             try:
-                out=anyio.run(Runner(s).run,script,[tag+'.iv',tag+'.qe'])
+                out=anyio.run(Runner(s).run,script,[tag+'.iv'] if args.iv_only else [tag+'.iv',tag+'.qe'])
                 row.update(run_id=out.run_id,errors=str(out.errors))
                 for name,path in out.files.items(): shutil.copyfile(path,dest/name)
                 applied=s.home/'def'/(tag+'_applied.def')
@@ -95,14 +102,15 @@ def main():
                         for key in ('Voc_V','FF_pct','PCE_pct'): row.pop(key,None)
                         row['errors']='No zero-current crossing within converged voltage range'
                     qe={}
-                    for line in (dest/(tag+'.qe')).read_text(errors='replace').splitlines():
-                        try:
-                            x,y,e=map(float,line.split())
-                        except ValueError: continue
-                        if 300<=x<=1100 and 0<=y<=100: qe[x]=y
+                    if not args.iv_only:
+                        for line in (dest/(tag+'.qe')).read_text(errors='replace').splitlines():
+                            try:
+                                x,y,e=map(float,line.split())
+                            except ValueError: continue
+                            if 300<=x<=1100 and 0<=y<=100: qe[x]=y
                     if all(x in qe for x,y in targets):
                         row['EQE_RMSE_pp']=math.sqrt(sum((qe[x]-y)**2 for x,y in targets)/len(targets))
-                    row['status']='ok' if all(k in row for k in fields[2:10]) else 'incomplete'
+                    row['status']='ok' if all(k in row for k in fields[2:10] if not (args.iv_only and k=='EQE_RMSE_pp')) else 'incomplete'
             except Exception as exc: row['errors']=repr(exc)
             writer.writerow(row); f.flush(); print(row,flush=True)
     print('RESULTS:',dest)
