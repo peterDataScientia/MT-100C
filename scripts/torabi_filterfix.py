@@ -65,8 +65,11 @@ def prepare(home):
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--prepare-only',type=Path)
+    p.add_argument('--stop-voltage',type=float,default=1.5,help='Light J-V upper voltage; must bracket Voc')
     args=p.parse_args()
     if args.prepare_only: print(prepare(args.prepare_only)); return
+    if not math.isfinite(args.stop_voltage) or args.stop_voltage <= 0:
+        p.error('--stop-voltage must be positive and finite')
     import anyio
     from scaps_mcp.config import load_settings
     from scaps_mcp.runner import Runner
@@ -77,7 +80,7 @@ def main():
     for f in (s.home/'absorption').glob(tag+'_*.abs'): shutil.copyfile(f,dest/f.name)
     for mode in ('light','dark','qe'):
         q=tag+'_'+mode; ext='qe' if mode=='qe' else 'iv'
-        actions=['action qe.startlambda 300','action qe.stoplambda 1100','action qe.increment 10','action qe.doqe'] if mode=='qe' else ['action iv.startV 0','action iv.stopV 0.65','action iv.increment 0.005','action iv.doiv']
+        actions=['action qe.startlambda 300','action qe.stoplambda 1100','action qe.increment 10','action qe.doqe'] if mode=='qe' else ['action iv.startV 0',f'action iv.stopV {args.stop_voltage if mode=="light" else 0.65:g}','action iv.increment 0.005','action iv.doiv']
         script='\n'.join(['set quitscript.quitSCAPS','set errorhandling.overwritefile','clear all',f'load definitionfile {tag}.def','set contactright.opticalfilter.on','set contactright.opticalfilter.transmission','set contactright.opticalfilter.value 0.73','load spectrumfile AM1_5G 1 sun.spe','clear actions','action '+('dark' if mode=='dark' else 'light'),'action workingpoint.temperature 298.15',*actions,'calculate singleshot',f'save results.{ext} {q}.{ext}'])+'\n'
         (dest/(q+'.script')).write_text(script)
         out=anyio.run(Runner(s).run,script,[q+'.'+ext])
@@ -92,10 +95,11 @@ def main():
                 if len(line.split())!=11: continue
                 try: v,j,*_=map(float,line.split())
                 except ValueError: continue
-                if 0<=v<=.650001: rows.append(j)
+                if 0<=v<=args.stop_voltage+1e-6: rows.append(j)
             m=opt.metrics(file)
             if out.errors or out.timed_out or not rows or not min(rows)<=0<=max(rows):
                 for k in ('Voc_V','FF_pct','PCE_pct'): m.pop(k,None)
+                print('Voc not bracketed; increase --stop-voltage if the sweep completed successfully.',flush=True)
             print('Diagnostic metrics:',m,'Experimental:',TARGET,flush=True)
             with (dest/'comparison.csv').open('w',newline='') as f:
                 w=csv.writer(f);w.writerow(['metric','simulation','experimental'])
