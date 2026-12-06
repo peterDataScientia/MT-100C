@@ -1,0 +1,882 @@
+figure,pdf_page,series,x,y,x_unit,y_unit,method
+Fig 5.8,59,CdSe_T,310,6.324324,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,320,10.216216,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,330,15.567568,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,340,19.216216,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,350,22.378378,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,360,23.351351,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,370,25.783784,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,380,27.72973,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,390,31.135135,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,400,33.567568,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,410,35.513514,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,420,36.0,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,430,36.486486,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,440,36.972973,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,450,38.189189,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,460,39.405405,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,470,41.837838,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,480,43.297297,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,490,45.0,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,500,45.972973,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,510,46.702703,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,520,47.189189,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,530,47.675676,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,540,48.162162,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,550,48.648649,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,560,49.135135,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,570,50.351351,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,580,51.810811,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,590,54.0,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,600,55.459459,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,610,56.432432,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,620,57.648649,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,630,58.135135,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,640,58.621622,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,650,58.864865,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,660,59.108108,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,670,58.864865,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,680,58.864865,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,690,58.864865,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,700,59.351351,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,710,60.081081,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,720,61.540541,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,730,62.756757,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,740,64.702703,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,750,65.675676,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,760,66.891892,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,770,67.621622,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,780,68.594595,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,790,69.081081,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,800,70.054054,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,810,70.540541,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,820,71.27027,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,830,71.513514,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,840,72.0,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,850,72.243243,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,860,72.486486,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,870,72.486486,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,880,72.72973,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_T,890,72.486486,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,360,31.746032,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,370,33.439153,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,380,35.343915,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,390,37.037037,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,400,37.671958,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,410,38.730159,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,420,40.0,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,430,41.269841,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,440,42.962963,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,450,44.867725,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,460,45.925926,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,470,46.984127,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,480,48.253968,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,490,48.888889,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,500,49.94709,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,510,50.793651,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,520,51.640212,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,530,52.910053,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,540,53.968254,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,550,54.603175,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,560,55.661376,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,570,56.719577,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,580,57.566138,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,590,58.835979,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,600,59.68254,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,610,60.10582,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,620,60.952381,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,630,61.587302,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,640,62.222222,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,650,63.068783,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,660,63.915344,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,670,64.338624,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,680,65.185185,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,690,66.455026,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,700,67.301587,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,710,68.783069,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,720,70.687831,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,730,71.957672,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,740,72.380952,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,750,72.380952,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,760,72.380952,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,770,71.957672,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,780,71.534392,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,790,71.111111,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,800,70.687831,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,810,70.26455,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,820,69.84127,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,830,69.417989,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,840,68.571429,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,850,68.148148,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,860,67.724868,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,870,66.878307,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,880,65.820106,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,890,64.761905,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,900,63.492063,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,910,61.798942,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,920,60.10582,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,930,57.566138,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,940,54.603175,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,950,52.275132,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,960,48.677249,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,970,44.867725,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,980,41.481481,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,990,37.248677,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,1000,32.169312,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,1010,27.936508,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,1030,12.698413,nm,percent,raster median; approximate
+Fig 5.8,59,CdSe_EQE,1040,8.042328,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,310,13.135135,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,320,18.972973,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,330,25.540541,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,340,29.675676,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,350,32.594595,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,360,34.054054,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,370,36.0,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,380,37.945946,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,390,41.837838,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,400,43.783784,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,410,45.72973,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,420,46.216216,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,430,46.702703,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,440,47.675676,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,450,49.135135,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,460,50.594595,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,470,53.513514,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,480,55.945946,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,490,59.837838,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,500,63.243243,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,510,67.135135,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,520,69.567568,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,530,72.0,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,540,72.972973,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,550,74.432432,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,560,75.162162,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,570,75.891892,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,580,77.108108,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,590,78.567568,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,600,79.540541,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,610,79.783784,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,620,80.027027,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,630,79.783784,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,640,79.540541,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,650,79.054054,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,660,78.567568,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,670,78.324324,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,680,77.837838,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,690,77.594595,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,700,77.594595,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,710,77.594595,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,720,77.594595,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,730,77.594595,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,740,77.594595,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,750,77.837838,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,760,78.081081,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,770,78.567568,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,780,78.810811,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,790,79.054054,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,800,79.297297,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,810,79.540541,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,820,79.783784,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,830,80.027027,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,840,80.027027,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,850,80.027027,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,860,79.540541,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,870,79.540541,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,880,79.297297,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_T,890,79.054054,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,360,20.740741,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,370,21.164021,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,380,22.010582,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,390,23.068783,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,400,23.703704,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,410,24.973545,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,420,26.243386,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,430,27.513228,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,440,28.783069,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,450,29.84127,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,460,30.47619,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,470,31.746032,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,480,32.804233,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,490,33.862434,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,500,35.555556,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,510,37.671958,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,520,39.365079,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,530,41.058201,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,540,42.751323,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,550,43.597884,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,560,44.444444,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,570,44.867725,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,580,44.867725,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,590,45.291005,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,600,44.867725,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,610,43.809524,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,620,44.444444,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,630,44.867725,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,640,45.291005,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,650,46.137566,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,660,46.984127,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,670,47.830688,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,680,48.677249,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,690,49.94709,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,700,50.582011,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,710,51.640212,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,720,52.486772,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,730,53.333333,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,740,53.968254,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,750,54.603175,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,760,55.449735,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,770,55.873016,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,780,56.296296,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,790,57.142857,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,800,57.566138,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,810,57.989418,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,820,58.412698,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,830,58.835979,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,840,59.68254,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,850,60.740741,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,860,61.587302,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,870,62.857143,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,880,64.126984,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,890,65.185185,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,900,66.031746,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,910,66.455026,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,920,66.455026,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,930,65.608466,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,940,63.915344,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,950,62.222222,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,960,59.259259,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,970,55.449735,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,980,52.063492,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,990,46.560847,nm,percent,raster median; approximate
+Fig 5.8,59,CdS_EQE,1040,11.851852,nm,percent,raster median; approximate
+Fig 7.3,78,T400_JV,-190,-26.111111,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,-180,-26.111111,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,-170,-26.111111,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,-160,-25.925926,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,-150,-25.925926,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,-140,-25.740741,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,-130,-25.740741,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,-120,-25.740741,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,-110,-25.555556,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,-100,-25.37037,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,-90,-25.37037,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,-80,-25.37037,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,-70,-25.185185,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,-60,-25.0,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,-50,-25.0,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,-40,-24.814815,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,-30,-24.62963,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,-20,-24.62963,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,-10,-24.259259,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,0,-24.259259,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,10,-23.888889,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,20,-23.703704,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,30,-23.518519,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,40,-23.333333,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,50,-22.962963,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,60,-22.592593,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,70,-22.407407,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,80,-22.037037,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,90,-21.481481,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,100,-21.111111,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,110,-20.740741,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,120,-20.0,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,130,-19.444444,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,140,-18.888889,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,150,-17.777778,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,160,-17.037037,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,170,-16.111111,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,180,-15.185185,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,190,-14.074074,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,200,-12.592593,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,210,-11.111111,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,220,-10.0,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,230,-8.333333,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,240,-6.666667,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,250,-5.0,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,260,-2.592593,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,270,-1.111111,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,280,1.666667,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,290,3.518519,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,300,5.925926,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,310,8.888889,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,320,11.481481,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,330,14.074074,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,340,16.666667,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,350,19.259259,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,360,21.851852,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,370,25.740741,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,380,28.703704,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,390,31.851852,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,400,34.814815,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_JV,410,37.777778,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T400_EQE,360,0.364211,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,450,0.490526,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,460,0.501053,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,470,0.513684,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,480,0.522105,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,490,0.530526,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,500,0.543158,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,510,0.551579,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,520,0.56,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,530,0.572632,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,540,0.581053,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,550,0.589474,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,560,0.602105,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,570,0.610526,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,580,0.623158,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,590,0.631579,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,600,0.64,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,610,0.648421,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,620,0.652632,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,630,0.661053,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,640,0.665263,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,650,0.673684,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,660,0.682105,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,670,0.688421,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,680,0.694737,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,690,0.703158,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,700,0.711579,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,710,0.72,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,720,0.732632,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,730,0.749474,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,740,0.753684,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,750,0.755789,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,760,0.755789,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,770,0.751579,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,780,0.747368,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,790,0.743158,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,800,0.736842,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,810,0.732632,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,820,0.724211,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,830,0.72,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,840,0.711579,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,850,0.701053,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,860,0.690526,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,870,0.677895,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,880,0.661053,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,890,0.644211,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,900,0.614737,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,910,0.591579,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,920,0.566316,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,930,0.541053,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,940,0.515789,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,950,0.490526,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,960,0.463158,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,970,0.429474,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,980,0.378947,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,990,0.324211,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,1010,0.210526,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,1020,0.16,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T400_EQE,1030,0.122105,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_JV,-190,-22.407407,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,-180,-22.222222,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,-170,-22.037037,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,-160,-22.037037,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,-150,-21.851852,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,-140,-21.851852,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,-130,-21.666667,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,-120,-21.666667,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,-110,-21.481481,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,-100,-21.296296,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,-90,-21.111111,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,-80,-20.925926,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,-70,-20.925926,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,-60,-20.740741,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,-50,-20.555556,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,-40,-20.37037,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,-30,-20.185185,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,-20,-20.0,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,-10,-19.62963,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,0,-19.444444,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,10,-19.259259,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,20,-18.888889,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,30,-18.703704,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,40,-18.518519,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,50,-17.962963,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,60,-17.592593,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,70,-17.407407,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,80,-17.037037,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,90,-16.481481,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,100,-15.925926,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,110,-15.37037,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,120,-14.814815,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,130,-14.074074,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,140,-13.703704,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,150,-12.592593,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,160,-11.851852,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,170,-11.111111,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,180,-10.37037,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,190,-9.62963,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,200,-8.333333,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,210,-7.407407,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,220,-6.296296,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,230,-5.185185,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,240,-4.074074,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,250,-2.962963,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,260,-1.481481,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,270,-0.185185,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,280,0.555556,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,290,2.037037,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,300,3.148148,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,310,4.62963,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,320,5.740741,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,330,6.666667,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,340,7.777778,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,350,8.518519,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,360,9.62963,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,370,10.37037,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,380,11.111111,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,390,11.851852,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,400,12.222222,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,410,12.962963,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,420,13.703704,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,430,14.074074,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,440,14.444444,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,450,14.814815,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,460,15.185185,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,470,15.740741,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,480,16.111111,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,490,16.296296,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,500,16.666667,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,510,17.037037,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,520,17.407407,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,530,17.777778,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,540,17.962963,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,550,18.333333,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,560,18.518519,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,570,18.888889,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,580,19.259259,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_JV,590,19.444444,mV,mA/cm2,raster median; approximate
+Fig 7.3,78,T1200_EQE,360,0.303158,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,450,0.433684,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,460,0.446316,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,470,0.458947,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,480,0.469474,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,490,0.477895,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,500,0.488421,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,510,0.496842,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,520,0.507368,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,530,0.517895,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,540,0.526316,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,550,0.534737,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,560,0.547368,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,570,0.555789,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,580,0.568421,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,590,0.576842,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,600,0.585263,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,610,0.589474,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,620,0.593684,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,630,0.602105,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,640,0.606316,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,650,0.614737,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,660,0.623158,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,670,0.627368,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,680,0.635789,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,690,0.642105,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,700,0.650526,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,710,0.661053,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,720,0.673684,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,730,0.688421,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,740,0.694737,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,750,0.696842,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,760,0.694737,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,770,0.692632,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,780,0.690526,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,790,0.686316,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,800,0.682105,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,810,0.677895,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,820,0.673684,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,830,0.667368,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,840,0.661053,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,850,0.656842,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,860,0.650526,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,870,0.644211,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,880,0.635789,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,890,0.623158,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,900,0.591579,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,910,0.566316,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,920,0.536842,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,930,0.505263,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,940,0.471579,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,950,0.433684,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,960,0.397895,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,970,0.36,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,980,0.309474,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,990,0.271579,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,1000,0.231579,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,1010,0.185263,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,1020,0.132632,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,1030,0.090526,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,1040,0.063158,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,1050,0.04,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,1060,0.021053,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,1070,0.012632,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,1080,0.008421,nm,arb.unit,raster median; approximate
+Fig 7.3,78,T1200_EQE,1090,0.008421,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_JV,-190,-25.075377,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,-180,-24.899497,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,-170,-24.899497,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,-160,-24.899497,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,-150,-24.899497,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,-140,-24.899497,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,-130,-24.899497,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,-120,-24.899497,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,-110,-24.899497,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,-100,-24.723618,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,-90,-24.547739,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,-80,-24.547739,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,-70,-24.547739,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,-60,-24.547739,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,-50,-24.547739,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,-40,-24.547739,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,-30,-24.371859,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,-20,-24.19598,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,-10,-24.19598,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,0,-24.19598,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,10,-24.020101,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,20,-23.844221,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,30,-23.844221,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,40,-23.668342,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,50,-23.668342,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,60,-23.316583,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,90,-23.316583,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,100,-22.964824,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,110,-22.613065,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,120,-22.437186,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,130,-22.085427,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,140,-21.733668,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,150,-21.20603,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,160,-20.854271,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,170,-20.502513,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,180,-19.798995,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,190,-19.095477,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,200,-18.39196,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,210,-17.336683,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,220,-16.281407,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,230,-15.226131,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,240,-13.819095,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,250,-12.41206,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,260,-10.653266,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,270,-8.894472,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,280,-6.959799,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,290,-4.849246,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,300,-2.914573,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,310,-0.276382,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,320,4.120603,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,330,6.231156,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,340,9.045226,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,350,11.859296,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,360,14.849246,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,370,18.015075,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,380,21.180905,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,390,24.522613,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,400,28.040201,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,410,31.557789,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,420,35.075377,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_JV,430,38.241206,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T400_EQE,360,0.365482,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,370,0.381726,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,380,0.40203,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,390,0.414213,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,400,0.422335,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,410,0.434518,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,420,0.454822,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,430,0.471066,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,440,0.485279,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,450,0.499492,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,460,0.513706,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,470,0.523858,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,480,0.53198,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,490,0.544162,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,500,0.556345,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,510,0.568528,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,520,0.57665,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,530,0.588832,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,540,0.601015,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,550,0.609137,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,560,0.617259,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,570,0.625381,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,580,0.639594,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,590,0.649746,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,600,0.653807,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,610,0.661929,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,620,0.66599,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,630,0.674112,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,640,0.682234,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,650,0.686294,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,660,0.694416,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,670,0.700508,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,680,0.706599,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,690,0.71066,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,700,0.718782,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,710,0.730964,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,720,0.741117,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,730,0.747208,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,740,0.749239,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,750,0.745178,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,760,0.739086,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,770,0.735025,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,780,0.726904,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,790,0.71066,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,800,0.702538,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,810,0.694416,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,820,0.682234,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,830,0.66599,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,840,0.653807,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,850,0.637563,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,860,0.617259,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,870,0.594924,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,880,0.560406,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,890,0.53198,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,900,0.503553,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,910,0.475127,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,920,0.438579,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,930,0.410152,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,940,0.383756,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,950,0.35736,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,960,0.320812,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,970,0.292386,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,980,0.259898,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,990,0.225381,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,1000,0.174619,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,1010,0.13401,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,1020,0.097462,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,1030,0.064975,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,1040,0.036548,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,1050,0.022335,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,1060,0.012183,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,1070,0.008122,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T400_EQE,1080,0.004061,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_JV,-190,-26.482412,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,-180,-26.306533,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,-170,-26.306533,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,-160,-26.306533,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,-150,-26.306533,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,-140,-26.306533,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,-130,-26.130653,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,-120,-25.954774,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,-110,-25.954774,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,-100,-25.954774,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,-90,-25.954774,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,-80,-25.778894,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,-70,-25.603015,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,-60,-25.603015,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,-50,-25.427136,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,-40,-25.251256,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,-30,-25.251256,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,-20,-25.251256,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,-10,-25.075377,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,0,-24.899497,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,10,-24.723618,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,20,-24.547739,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,30,-24.371859,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,40,-24.371859,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,50,-24.020101,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,60,-23.844221,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,70,-23.668342,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,80,-23.140704,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,90,-22.788945,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,100,-22.261307,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,110,-21.909548,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,120,-21.557789,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,130,-21.20603,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,140,-20.502513,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,150,-20.150754,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,160,-19.447236,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,170,-18.743719,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,180,-18.040201,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,190,-17.160804,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,200,-16.281407,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,210,-15.226131,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,220,-14.170854,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,230,-12.939698,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,240,-11.708543,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,250,-10.301508,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,260,-8.894472,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,270,-7.135678,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,280,-5.376884,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,290,-3.61809,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,300,-1.859296,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,310,1.130653,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,320,2.713568,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,330,4.648241,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,340,7.462312,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,350,9.924623,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,360,12.386935,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,370,15.025126,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,380,17.663317,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,390,20.301508,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,400,23.115578,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,410,25.929648,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,420,28.919598,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,430,31.909548,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,440,34.723618,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,450,37.889447,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_JV,460,39.296482,mV,mA/cm2,raster median; approximate
+Fig 7.10,84,T1200_EQE,360,0.332995,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,370,0.351269,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,380,0.373604,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,390,0.387817,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,400,0.39797,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,410,0.404061,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,420,0.418274,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,430,0.434518,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,440,0.446701,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,450,0.462944,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,460,0.479188,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,470,0.48934,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,480,0.499492,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,490,0.507614,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,500,0.519797,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,510,0.527919,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,520,0.536041,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,530,0.546193,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,540,0.558376,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,550,0.568528,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,560,0.57665,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,570,0.586802,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,580,0.601015,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,590,0.609137,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,600,0.617259,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,610,0.625381,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,620,0.629442,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,630,0.637563,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,640,0.641624,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,650,0.649746,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,660,0.653807,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,670,0.661929,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,680,0.670051,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,690,0.676142,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,700,0.686294,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,710,0.702538,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,720,0.716751,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,730,0.726904,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,740,0.732995,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,750,0.735025,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,760,0.730964,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,770,0.726904,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,780,0.722843,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,790,0.716751,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,800,0.71066,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,810,0.702538,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,820,0.698477,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,830,0.686294,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,840,0.680203,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,850,0.672081,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,860,0.661929,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,870,0.653807,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,880,0.637563,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,890,0.625381,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,900,0.607107,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,910,0.584772,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,920,0.548223,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,930,0.519797,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,940,0.491371,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,950,0.462944,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,960,0.420305,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,970,0.387817,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,980,0.353299,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,990,0.314721,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,1000,0.255838,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,1010,0.209137,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,1020,0.158376,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,1030,0.109645,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,1040,0.060914,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,1050,0.036548,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,1060,0.022335,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,1070,0.014213,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,1080,0.008122,nm,arb.unit,raster median; approximate
+Fig 7.10,84,T1200_EQE,1090,0.008122,nm,arb.unit,raster median; approximate
+Fig 7.5,79,T400_DLCP,0.11743,7.388757761684026e+16,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T400_DLCP,0.125352,6.4212421472419736e+16,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T400_DLCP,0.132218,5.779692884153325e+16,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T400_DLCP,0.140141,4.8496934285282104e+16,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T400_DLCP,0.149648,4.6010520134678344e+16,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T400_DLCP,0.159155,5.022875122296727e+16,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T400_DLCP,0.167077,5.483370850913757e+16,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T400_DLCP,0.173944,6.5348871955021656e+16,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T400_DLCP,0.178169,6.768246860351479e+16,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T400_DLCP,0.182394,7.0099397575198504e+16,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T400_DLCP,0.187148,8.208914159638262e+16,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T400_DLCP,0.190317,9.281518777213528e+16,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T400_DLCP,0.193486,9.61296016959654e+16,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T400_CV,0.11743,1.3182567385564101e+17,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T400_CV,0.124824,9.783093190178288e+16,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T400_CV,0.132218,8.96150501946605e+16,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T400_CV,0.140669,7.260263465258006e+16,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T400_CV,0.14912,6.309573444801943e+16,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T400_CV,0.158099,6.309573444801943e+16,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T400_CV,0.166549,7.260263465258006e+16,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T400_CV,0.174472,9.281518777213528e+16,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T400_CV,0.178169,1.1257153068624906e+17,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T400_CV,0.182394,1.3415876373509549e+17,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T400_CV,0.186092,1.4140871977997355e+17,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T400_CV,0.189261,1.571051697103648e+17,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T400_CV,0.19243,2.4359404472920272e+17,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T1200_DLCP,0.126408,6.650543567537037e+16,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T1200_DLCP,0.130634,3.9985705396570616e+16,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T1200_DLCP,0.141197,2.9674332072676596e+16,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T1200_DLCP,0.155986,2.446647643989629e+16,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T1200_DLCP,0.173415,2.2411771733392092e+16,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T1200_DLCP,0.187676,2.2411771733392092e+16,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T1200_DLCP,0.200352,2.36229066263447e+16,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T1200_DLCP,0.209859,2.4899491397440468e+16,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T1200_DLCP,0.217254,2.6245062966121136e+16,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T1200_DLCP,0.223063,2.7663349387388e+16,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T1200_DLCP,0.228345,2.8651202696637936e+16,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T1200_DLCP,0.231514,2.9674332072676596e+16,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T1200_CV,0.126408,7.134003750712594e+16,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T1200_CV,0.134859,5.779692884153325e+16,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T1200_CV,0.141197,4.6824827968160056e+16,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T1200_CV,0.155986,3.662768948966007e+16,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T1200_CV,0.172887,3.2968200147582508e+16,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T1200_CV,0.187676,3.5364818096244336e+16,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T1200_CV,0.200352,4.2146537819870184e+16,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T1200_CV,0.209331,5.202241103690584e+16,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T1200_CV,0.216725,6.309573444801943e+16,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T1200_CV,0.223063,7.519526188283562e+16,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T1200_CV,0.228345,9.44578584971715e+16,um,cm^-3,manual marker center; approximate
+Fig 7.5,79,T1200_CV,0.231514,1.295331576087549e+17,um,cm^-3,manual marker center; approximate
+Fig 7.12,85,T400_DLCP,0.045696,2.1544346900318778e+17,um,cm^-3,manual marker center; approximate
+Fig 7.12,85,T400_DLCP,0.046835,1.5724657563836912e+17,um,cm^-3,manual marker center; approximate
+Fig 7.12,85,T400_DLCP,0.05538,1.317219403895693e+17,um,cm^-3,manual marker center; approximate
+Fig 7.12,85,T400_DLCP,0.067911,1.2915496650148827e+17,um,cm^-3,manual marker center; approximate
+Fig 7.12,85,T400_DLCP,0.078734,1.541821821708871e+17,um,cm^-3,manual marker center; approximate
+Fig 7.12,85,T400_DLCP,0.091266,1.8405908764416496e+17,um,cm^-3,manual marker center; approximate
+Fig 7.12,85,T400_DLCP,0.09981,2.1544346900318778e+17,um,cm^-3,manual marker center; approximate
+Fig 7.12,85,T400_DLCP,0.110063,2.6230309729523274e+17,um,cm^-3,manual marker center; approximate
+Fig 7.12,85,T400_CV,0.046835,3.7380884438418586e+17,um,cm^-3,manual marker center; approximate
+Fig 7.12,85,T400_CV,0.05538,1.5117750706156598e+17,um,cm^-3,manual marker center; approximate
+Fig 7.12,85,T400_CV,0.067911,1.1705125335604029e+17,um,cm^-3,manual marker center; approximate
+Fig 7.12,85,T400_CV,0.078734,1.2915496650148827e+17,um,cm^-3,manual marker center; approximate
+Fig 7.12,85,T400_CV,0.087278,1.7350669579993248e+17,um,cm^-3,manual marker center; approximate
+Fig 7.12,85,T400_CV,0.094114,2.6230309729523274e+17,um,cm^-3,manual marker center; approximate
+Fig 7.12,85,T400_CV,0.101519,3.2570206556597696e+17,um,cm^-3,manual marker center; approximate
+Fig 7.12,85,T400_CV,0.109494,5.6511489211566086e+17,um,cm^-3,manual marker center; approximate
+Fig 7.12,85,T1200_DLCP,0.062785,9.614041288202003e+16,um,cm^-3,manual marker center; approximate
+Fig 7.12,85,T1200_DLCP,0.073608,7.443803013251696e+16,um,cm^-3,manual marker center; approximate
+Fig 7.12,85,T1200_DLCP,0.088987,5.7634663341931336e+16,um,cm^-3,manual marker center; approximate
+Fig 7.12,85,T1200_DLCP,0.106646,4.462442668921075e+16,um,cm^-3,manual marker center; approximate
+Fig 7.12,85,T1200_DLCP,0.124304,3.7380884438418584e+16,um,cm^-3,manual marker center; approximate
+Fig 7.12,85,T1200_DLCP,0.141392,3.3217544185377644e+16,um,cm^-3,manual marker center; approximate
+Fig 7.12,85,T1200_DLCP,0.157911,3.19354841290895e+16,um,cm^-3,manual marker center; approximate
+Fig 7.12,85,T1200_DLCP,0.171582,3.19354841290895e+16,um,cm^-3,manual marker center; approximate
+Fig 7.12,85,T1200_DLCP,0.182975,3.3217544185377644e+16,um,cm^-3,manual marker center; approximate
+Fig 7.12,85,T1200_DLCP,0.192089,3.387774774440268e+16,um,cm^-3,manual marker center; approximate
+Fig 7.12,85,T1200_DLCP,0.199494,3.5938136638046404e+16,um,cm^-3,manual marker center; approximate
+Fig 7.12,85,T1200_DLCP,0.205759,3.812383499514913e+16,um,cm^-3,manual marker center; approximate
+Fig 7.12,85,T1200_DLCP,0.211456,3.965432834362101e+16,um,cm^-3,manual marker center; approximate
+Fig 7.12,85,T1200_CV,0.073038,9.062853448588947e+16,um,cm^-3,manual marker center; approximate
+Fig 7.12,85,T1200_CV,0.088987,6.113990876540346e+16,um,cm^-3,manual marker center; approximate
+Fig 7.12,85,T1200_CV,0.106076,4.923882631706752e+16,um,cm^-3,manual marker center; approximate
+Fig 7.12,85,T1200_CV,0.124304,4.206603936763963e+16,um,cm^-3,manual marker center; approximate
+Fig 7.12,85,T1200_CV,0.141392,3.8881551803081016e+16,um,cm^-3,manual marker center; approximate
+Fig 7.12,85,T1200_CV,0.157911,3.965432834362101e+16,um,cm^-3,manual marker center; approximate
+Fig 7.12,85,T1200_CV,0.171582,4.3754793750741976e+16,um,cm^-3,manual marker center; approximate
+Fig 7.12,85,T1200_CV,0.182975,5.2233450742668536e+16,um,cm^-3,manual marker center; approximate
+Fig 7.12,85,T1200_CV,0.192089,5.878016072274924e+16,um,cm^-3,manual marker center; approximate
+Fig 7.12,85,T1200_CV,0.199494,6.614740641230159e+16,um,cm^-3,manual marker center; approximate
+Fig 7.12,85,T1200_CV,0.205759,7.443803013251696e+16,um,cm^-3,manual marker center; approximate
+Fig 7.12,85,T1200_CV,0.211456,9.062853448588947e+16,um,cm^-3,manual marker center; approximate
